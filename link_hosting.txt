@@ -1,0 +1,3 @@
+https://[username-anda].github.io/proyek-akhir-web/
+
+*Catatan: Ganti [username-anda] dengan username GitHub Anda setelah Anda melakukan push repositori ini ke GitHub Pages, atau ganti dengan link Netlify Anda.*

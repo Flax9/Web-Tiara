@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Pendaftaran - TechCamp</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="pt-5 mt-4 text-white">
+
+    <!-- Background Neon Blobs -->
+    <div class="neon-blob blob-1"></div>
+    <div class="neon-blob blob-2" style="bottom: 20%; right: 10%;"></div>
+
+    <!-- Navigasi -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark glass-nav fixed-top shadow">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">TechCamp.</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tentang.html">Jadwal & Profil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-glass btn-glass-primary fw-bold ms-lg-3 px-4 active"
+                                href="login.html">Daftar / Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container py-5 mt-4">
+        <div class="row justify-content-center">
+
+            <!-- Area Single Card -->
+            <div class="col-md-8 col-lg-6 mb-4">
+                <div class="glass-card">
+                    <div class="card-body p-4 p-md-5 text-white">
+
+                        <!-- ================= SECTION LOGIN ================= -->
+                        <div id="loginSection">
+                            <h3 class="fw-bold text-center mb-4 text-white">Masuk ke Akun</h3>
+
+                            <!-- Form Login (Method GET) -->
+                            <form id="loginForm" method="GET" action="#">
+                                <fieldset>
+                                    <legend class="d-none">Formulir Login</legend>
+                                    <div class="mb-3 position-relative">
+                                        <label for="loginEmail" class="form-label fw-semibold text-white">Alamat
+                                            Email</label>
+                                        <input type="email" class="form-control form-control-lg text-white"
+                                            style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);"
+                                            id="loginEmail" name="email" placeholder="contoh@email.com" required>
+                                        <span class="error-message text-warning small mt-1 d-none"
+                                            id="loginEmailError"></span>
+                                    </div>
+                                    <div class="mb-4 position-relative">
+                                        <label for="loginPassword" class="form-label fw-semibold text-white">Kata
+                                            Sandi</label>
+                                        <input type="password" class="form-control form-control-lg text-white"
+                                            style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);"
+                                            id="loginPassword" name="password" placeholder="Masukkan password Anda"
+                                            required>
+                                    </div>
+                                    <button type="submit"
+                                        class="btn btn-glass btn-glass-primary w-100 py-3 mt-3">Masuk</button>
+                                </fieldset>
+                            </form>
+
+                            <p class="text-center mt-4 mb-0 text-light">Belum punya akun? <a href="#" id="showRegister"
+                                    class="text-info text-decoration-none fw-bold"
+                                    style="color: #4facfe !important;">Daftar di sini</a></p>
+                        </div>
+
+                        <!-- ================= SECTION REGISTER ================= -->
+                        <div id="registerSection" class="d-none">
+                            <h3 class="fw-bold text-center mb-4 text-white">Daftar Bootcamp</h3>
+
+                            <!-- Form Pendaftaran (Method POST) -->
+                            <form id="registerForm" method="POST" action="#">
+                                <fieldset class="border p-3 rounded mb-3"
+                                    style="border-color: rgba(255,255,255,0.3) !important;">
+                                    <legend class="w-auto px-2 fw-semibold text-warning fs-6">Data Pribadi</legend>
+
+                                    <div class="mb-3">
+                                        <label for="regName" class="form-label">Nama Lengkap</label>
+                                        <input type="text" class="form-control text-white"
+                                            style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);"
+                                            id="regName" name="fullname" placeholder="Nama sesuai KTP" required>
+                                        <span class="error-message text-warning small mt-1 d-none"
+                                            id="regNameError">Nama harus diisi.</span>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="regEmail" class="form-label">Email Aktif</label>
+                                        <input type="email" class="form-control text-white"
+                                            style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);"
+                                            id="regEmail" name="email" placeholder="Untuk aktivasi akun" required>
+                                        <span class="error-message text-warning small mt-1 d-none"
+                                            id="regEmailError">Format email tidak valid.</span>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="regPassword" class="form-label">Password Baru</label>
+                                        <input type="password" class="form-control text-white"
+                                            style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);"
+                                            id="regPassword" name="password" placeholder="Minimal 8 karakter" required>
+                                        <span class="error-message text-warning small mt-1 d-none"
+                                            id="regPasswordError">Password minimal 8 karakter.</span>
+                                    </div>
+                                </fieldset>
+
+                                <fieldset class="border p-3 rounded mb-4"
+                                    style="border-color: rgba(255,255,255,0.3) !important;">
+                                    <legend class="w-auto px-2 fw-semibold text-warning fs-6">Pilihan Program</legend>
+
+                                    <div class="mb-3">
+                                        <label for="regProgram" class="form-label">Pilih Kelas</label>
+                                        <select class="form-select text-white"
+                                            style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);"
+                                            id="regProgram" name="program" required>
+                                            <option value="" class="text-dark" selected disabled> Pilih Program Bootcamp
+                                            </option>
+                                            <option value="frontend" class="text-dark">Frontend Web Developer</option>
+                                            <option value="backend" class="text-dark">Backend Engineering</option>
+                                            <option value="fullstack" class="text-dark">Fullstack Developer</option>
+                                        </select>
+                                    </div>
+                                </fieldset>
+
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input" type="checkbox" value="" id="termsCheck" required>
+                                    <label class="form-check-label text-light small" for="termsCheck">
+                                        Saya menyetujui syarat dan ketentuan yang berlaku.
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="btn btn-glass btn-glass-primary w-100 py-3 mt-3">Daftar
+                                    Sekarang</button>
+                            </form>
+
+                            <p class="text-center mt-4 mb-0 text-light">Sudah punya akun? <a href="#" id="showLogin"
+                                    class="text-info text-decoration-none fw-bold"
+                                    style="color: #4facfe !important;">Masuk di sini</a></p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer HTML5 -->
+    <footer class="glass-nav py-4 mt-auto border-top">
+        <div class="container text-white">
+            <div class="text-center">
+                <p class="mb-0 text-light" style="color: #cbd5e1 !important;">&copy;
+                    <script>document.write(new Date().getFullYear())</script> TechCamp. All rights reserved. | Proyek
+                    Akhir Pemrograman Web
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <!-- Validasi Form JS -->
+    <script src="assets/js/validasi.html.js"></script>
+</body>
+
+</html>

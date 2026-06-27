@@ -1,0 +1,250 @@
+/* 
+   File: assets/css/style.css
+   Deskripsi: Kumpulan CSS kustom untuk Proyek Akhir Web
+*/
+
+/* 1. Pengaturan Dasar (Font Family & Body Background) */
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* Latar Belakang Gelap Deep Blue */
+    background: linear-gradient(135deg, #0a192f, #020c1b);
+    color: #ffffff; /* Teks putih untuk kontras */
+    position: relative;
+    overflow-x: hidden; /* Mencegah scroll ngang akibat blob */
+}
+
+/* 2. Aksen Neon Bercahaya (Diletakkan di belakang card) */
+.neon-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px); /* Membuatnya tampak memendar */
+    z-index: -1;
+    opacity: 0.6;
+}
+
+.blob-1 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, #00f2fe, #4facfe);
+    top: -100px;
+    left: -100px;
+}
+
+.blob-2 {
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, #0052d4, #4facfe);
+    bottom: 10%;
+    right: -50px;
+}
+
+/* 3. Utilitas Glassmorphism Utama (.glass-card) */
+.glass-card {
+    position: relative;
+    z-index: 1; /* Pastikan berada di depan neon blob */
+    border-radius: 16px; /* Kelengkungan yang lembut */
+    
+    /* Efek Kaca */
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    
+    /* Garis Tepi & Bayangan */
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+    color: #ffffff !important;
+}
+
+.glass-nav {
+    background: rgba(10, 25, 47, 0.7) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* 2. Styling Navigasi */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important; /* Warna peringatan bootstrap */
+}
+
+/* 3. Styling Hero Section & Jumbotron */
+.hero-section {
+    min-height: 80vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed; /* Parallax effect */
+}
+
+/* 4. Pseudo-class & Hover Effect (Cards & Buttons) */
+.hover-scale {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important;
+}
+
+.program-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid transparent;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    border-color: #0d6efd; /* Primary border on hover */
+    box-shadow: 0 15px 30px rgba(13, 110, 253, 0.15) !important;
+}
+
+.program-card img {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid #0d6efd;
+}
+
+/* 5. Tabel Custom Styles */
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-color: #ffffff;
+    --bs-table-border-color: rgba(255, 255, 255, 0.2);
+}
+
+.table th, .table td {
+    vertical-align: middle;
+    background-color: transparent !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    color: #ffffff !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important; /* Efek hover kaca */
+}
+
+/* 6. Form Styling */
+fieldset legend {
+    font-size: 1.1rem;
+}
+
+/* Mengubah warna placeholder input agar lebih terang */
+::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+    opacity: 1; /* Khusus untuk Firefox */
+}
+
+:-ms-input-placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+::-ms-input-placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* 7. Generated Content (::before / ::after) */
+.programs-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #4facfe; /* Ganti dengan aksen neon */
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* 8. JQuery UI Customization (Accordion) - Glassmorphism */
+.ui-accordion-header {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    padding: 15px !important;
+    border-radius: 8px !important;
+    margin-top: 10px !important;
+    transition: all 0.3s ease;
+}
+
+.ui-accordion-header:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.ui-accordion-header-active {
+    background: rgba(79, 172, 254, 0.2) !important; /* Aksen biru neon transparan */
+    color: #ffffff !important;
+    border-color: rgba(79, 172, 254, 0.5) !important;
+}
+
+.ui-accordion-content {
+    background: rgba(0, 0, 0, 0.2) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-top: none !important;
+    color: #cbd5e1 !important;
+    padding: 20px !important;
+    line-height: 1.6;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* 9. Styling Pesan Kesalahan Form */
+.error-message {
+    display: block;
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+}
+
+/* 10. Glassmorphism Buttons */
+.btn-glass {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 50px !important; /* Bentuk Pill (kapsul) */
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-glass:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Tombol Utama - Tema Gradien Ungu Neon */
+.btn-glass-primary {
+    background: linear-gradient(90deg, rgba(138, 43, 226, 0.8), rgba(106, 0, 244, 0.8)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important; /* Inner highlight terang */
+    box-shadow: 
+        0 8px 32px rgba(106, 0, 244, 0.5), /* Outer glow ungu */
+        inset 0 4px 15px rgba(255, 255, 255, 0.2) !important; /* Inner glow kaca */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.btn-glass-primary:hover {
+    background: linear-gradient(90deg, rgba(155, 77, 255, 0.9), rgba(123, 44, 191, 0.9)) !important;
+    border-color: rgba(255, 255, 255, 0.6) !important;
+    box-shadow: 
+        0 12px 40px rgba(106, 0, 244, 0.7), 
+        inset 0 6px 20px rgba(255, 255, 255, 0.4) !important;
+    transform: translateY(-3px);
+}

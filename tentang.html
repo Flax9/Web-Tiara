@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal & Profil - TechCamp</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- jQuery UI CSS (for Accordion) -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+</head>
+<body class="pt-5 mt-4">
+
+    <!-- Background Neon Blobs -->
+    <div class="neon-blob blob-1"></div>
+    <div class="neon-blob blob-2" style="top: 30%; right: 20%; background: radial-gradient(circle, #fdbb2d, #b21f1f);"></div>
+
+    <!-- Navigasi -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark glass-nav fixed-top shadow">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">TechCamp.</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="tentang.html">Jadwal & Profil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-glass btn-glass-primary fw-bold ms-lg-3 px-4" href="login.html">Daftar / Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Header Section -->
+    <section class="glass-nav py-5 border-bottom border-secondary mt-5">
+        <div class="container text-center text-white mt-4">
+            <h1 class="fw-bold">Informasi Jadwal & Profil</h1>
+            <p class="text-light" style="color: #cbd5e1 !important;">Jadwal lengkap bootcamp dan profil tim pengembang website ini.</p>
+        </div>
+    </section>
+
+    <!-- Table Jadwal -->
+    <section class="container py-5 text-white">
+        <h2 class="mb-4 text-center fw-bold">Jadwal Kelas TechCamp 2026</h2>
+        <div class="table-responsive shadow-sm glass-card p-3">
+            <table class="table table-bordered table-hover mb-0 text-white" border="1" style="background: transparent;">
+                <thead class="text-center" style="background: rgba(255,255,255,0.2);">
+                    <tr>
+                        <th rowspan="2" class="align-middle text-white">Program Bootcamp</th>
+                        <th colspan="3" class="text-white">Jadwal Pertemuan Mingguan</th>
+                        <th rowspan="2" class="align-middle text-white">Mentor Utama</th>
+                    </tr>
+                    <tr>
+                        <th class="text-white">Hari</th>
+                        <th class="text-white">Waktu (WIB)</th>
+                        <th class="text-white">Sesi</th>
+                    </tr>
+                </thead>
+                <tbody class="text-center">
+                    <!-- Row 1 & 2 -->
+                    <tr>
+                        <td rowspan="2" class="align-middle fw-bold" style="background: rgba(255,255,255,0.1);">Frontend Web Developer</td>
+                        <td>Senin</td>
+                        <td>19:00 - 21:00</td>
+                        <td>HTML & CSS</td>
+                        <td rowspan="2" class="align-middle">Andi Wijaya</td>
+                    </tr>
+                    <tr>
+                        <td>Rabu</td>
+                        <td>19:00 - 21:00</td>
+                        <td>JavaScript & React</td>
+                    </tr>
+                    
+                    <!-- Row 3 & 4 -->
+                    <tr>
+                        <td rowspan="2" class="align-middle fw-bold" style="background: rgba(255,255,255,0.1);">Backend Engineering</td>
+                        <td>Selasa</td>
+                        <td>19:30 - 21:30</td>
+                        <td>Node JS & Express</td>
+                        <td rowspan="2" class="align-middle">Budi Santoso</td>
+                    </tr>
+                    <tr>
+                        <td>Kamis</td>
+                        <td>19:30 - 21:30</td>
+                        <td>Database & API</td>
+                    </tr>
+
+                    <!-- Row 5 (Fullstack) -->
+                    <tr>
+                        <td class="align-middle fw-bold" style="background: rgba(255,255,255,0.1);">Fullstack Developer</td>
+                        <td colspan="3" class="align-middle" style="background: rgba(253, 187, 45, 0.5); color: #fff;">
+                            <span class="fw-bold">Intensif:</span> Senin - Jumat (19:00 - 22:00)
+                        </td>
+                        <td class="align-middle">Tim Mentor</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Profil Tim -->
+    <section class="glass-nav py-5 border-top border-secondary">
+        <div class="container text-white">
+            <h2 class="mb-5 text-center fw-bold">Profil Tim Pengembang</h2>
+            <div class="row justify-content-center text-center g-4">
+                <div class="col-md-4">
+                    <img src="https://ui-avatars.com/api/?name=Solo+Developer&background=random&size=150" alt="Foto Profil Solo Developer" class="rounded-circle shadow mb-3 border border-3 border-white">
+                    <h5 class="fw-bold">Solo Developer</h5>
+                    <p class="text-light mb-0">NIM: 123456789</p>
+                    <p class="small text-light">Fullstack Developer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (JQuery UI Accordion) -->
+    <section class="container py-5">
+        <h2 class="mb-4 text-center fw-bold">Pertanyaan yang Sering Diajukan (FAQ)</h2>
+        <div id="faq-accordion" class="mx-auto" style="max-width: 800px;">
+            <h3>Apakah bootcamp ini untuk pemula?</h3>
+            <div>
+                <p>Ya, materi dirancang dari nol (basic) hingga tingkat menengah dan siap kerja. Kami memastikan setiap peserta memahami fundamental dengan kuat.</p>
+            </div>
+            
+            <h3>Berapa lama durasi bootcamp?</h3>
+            <div>
+                <p>Setiap program berdurasi 12 minggu dengan pertemuan rutin 2-5 kali seminggu tergantung kelas yang Anda ambil.</p>
+            </div>
+            
+            <h3>Apakah disediakan sertifikat?</h3>
+            <div>
+                <p>Tentu, setelah lulus peserta akan mendapatkan sertifikat digital yang bisa dilampirkan ke LinkedIn atau CV Anda.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer HTML5 -->
+    <footer class="glass-nav py-5 mt-auto border-top border-secondary mt-5">
+        <div class="container text-white">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h5 class="fw-bold">TechCamp.</h5>
+                    <p class="text-light" style="color: #cbd5e1 !important;">Platform Bootcamp Coding terbaik untuk mempersiapkan karir Anda di era digital.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5 class="fw-bold">Kontak Kami</h5>
+                    <address class="text-light" style="color: #cbd5e1 !important;">
+                        <strong>TechCamp Headquarters</strong><br>
+                        Jl. Sudirman No. 123, Jakarta Selatan<br>
+                        <abbr title="Telepon">P:</abbr> (021) 1234-5678
+                    </address>
+                </div>
+            </div>
+            <div class="text-center mt-4 pt-3 border-top border-secondary">
+                <p class="mb-0 text-light" style="color: #cbd5e1 !important;">&copy; <script>document.write(new Date().getFullYear())</script> TechCamp. All rights reserved. | Proyek Akhir Pemrograman Web</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- jQuery UI JS -->
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Inisialisasi JQuery UI Accordion
+            $("#faq-accordion").accordion({
+                collapsible: true,
+                heightStyle: "content",
+                active: false // semua tertutup di awal
+            });
+        });
+    </script>
+</body>
+</html>
